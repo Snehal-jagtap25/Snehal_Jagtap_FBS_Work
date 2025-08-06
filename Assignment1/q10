@@ -1,0 +1,8 @@
+# Program to calculate the area of an equilateral triangle without using import
+side = int(input("Enter the length of the side: "))
+
+sqrt_3 = 1.732
+
+area = (sqrt_3 / 4) * (side ** 2)
+
+print("The area of the equilateral triangle is:", round(area, 2))

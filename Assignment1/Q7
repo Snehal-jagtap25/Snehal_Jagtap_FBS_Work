@@ -1,0 +1,13 @@
+# to find the roots of a quadratic equation
+
+a = int(input("Enter coefficient a: "))
+b = int(input("Enter coefficient b: "))
+c = int(input("Enter coefficient c: "))
+
+D = b**2 - 4*a*c
+
+root1 = (-b + D**0.5) / (2 * a)
+root2 = (-b - D**0.5) / (2 * a)
+
+print("Root 1:", root1)
+print("Root 2:", root2)
