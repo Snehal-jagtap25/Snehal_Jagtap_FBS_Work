@@ -1,0 +1,11 @@
+def calculate_total_salary(basic_salary):
+    da = 0.10 * basic_salary
+    ta = 0.12 * basic_salary
+    hra = 0.15 * basic_salary
+    total_salary = basic_salary + da + ta + hra
+    return total_salary
+
+basic = int(input("Enter the basic salary of the employee: "))
+total = calculate_total_salary(basic)
+
+print(f"Total Salary = {total:.2f}")

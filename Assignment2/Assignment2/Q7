@@ -1,0 +1,12 @@
+umber = int(input("Enter a three-digit number: "))
+
+if 100 <= number <= 999:
+
+    hundreds = number // 100
+    tens = (number // 10) % 10
+    units = number % 10
+
+    digit_sum = hundreds + tens + units 
+
+    print("Sum of digits:", digit_sum)
+

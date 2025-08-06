@@ -1,0 +1,9 @@
+feet = int(input("Enter feet: "))
+inches = int(input("Enter inches: "))
+
+meters_total = feet * 0.3048 + inches * 0.0254
+
+meters = int(meters_total)
+centimeters = (meters_total - meters) * 100
+
+print("Distance:", meters, "meters and", round(centimeters, 2), "centimeters")

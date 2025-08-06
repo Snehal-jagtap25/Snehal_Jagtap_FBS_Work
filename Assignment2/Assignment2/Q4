@@ -1,0 +1,9 @@
+base = int(input("Enter base of triangle: "))
+height = int(input("Enter height of triangle: "))
+triangle_area = (base * height) / 2
+print("Area of triangle =", triangle_area)
+
+length = int(input("\nEnter length of rectangle: "))
+width = int(input("Enter width of rectangle: "))
+rectangle_area = length * width
+print("Area of rectangle =", rectangle_area)
