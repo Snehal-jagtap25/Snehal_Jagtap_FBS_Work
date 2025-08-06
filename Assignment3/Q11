@@ -1,0 +1,16 @@
+ticket = int(input("Enter ticket price: "))
+total = 0
+
+for i in range(1, 6):
+    age = int(input(f"Enter age of person {i}: "))
+
+    if age < 12:
+        pay = ticket * 70 // 100  
+    elif age > 59:
+        pay = ticket * 50 // 100  
+    else:
+        pay = ticket
+
+    total += pay
+
+print("Total ticket amount to be paid:", total)

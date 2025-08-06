@@ -1,0 +1,10 @@
+# Program to check if an integer is positive or negative
+
+num = int(input("Enter an integer: "))
+
+if num > 0:
+    print("The number is positive.")
+else:
+    print("The number is negative.")
+
+

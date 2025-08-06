@@ -1,0 +1,12 @@
+# Program to check correct User ID and Password (integer version)
+
+correct_userid = 1234
+correct_password = 5678
+
+userid = int(input("Enter User ID: "))
+password = int(input("Enter Password: "))
+
+if userid == correct_userid and password == correct_password:
+    print("Login successful!")
+else:
+    print("Invalid User ID or Password.")

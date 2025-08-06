@@ -1,0 +1,9 @@
+num = int(input("Enter a 3-digit number: "))
+
+hundreds = num // 100
+units = num % 10
+
+if hundreds == units:
+    print("It is a palindrome.")
+else:
+    print("It is not a palindrome.")

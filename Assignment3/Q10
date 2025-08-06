@@ -1,0 +1,11 @@
+
+print("Enter 1 for Male, 2 for Female")
+gender = int(input("Enter gender: "))
+age = int(input("Enter age: "))
+
+if gender == 1 and age >= 21:
+    print("Eligible for marriage.")
+elif gender == 2 and age >= 18:
+    print("Eligible for marriage.")
+else:
+    print("Not eligible for marriage.")
