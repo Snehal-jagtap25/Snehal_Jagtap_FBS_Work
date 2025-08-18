@@ -1,0 +1,14 @@
+def is_palindrome(num):
+    original = num
+    rev = 0
+    while num > 0:
+        digit = num % 10
+        rev = rev * 10 + digit
+        num //= 10
+    return original == rev
+
+n = int(input("Enter a number: "))
+if is_palindrome(n):
+    print(n, "is a Palindrome")
+else:
+    print(n, "is NOT a Palindrome")
